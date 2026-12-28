@@ -21,9 +21,9 @@ Sleep 500ms
 Type "python3 mindprint.py" Sleep 400ms Enter
 Sleep 1.4s
 
-Type "Jordan" Sleep 400ms Enter
+Type "John" Sleep 400ms Enter
 Sleep 500ms
-Type "Reed" Sleep 400ms Enter
+Type "Doe" Sleep 400ms Enter
 Sleep 500ms
 Type "29" Sleep 400ms Enter
 Sleep 500ms

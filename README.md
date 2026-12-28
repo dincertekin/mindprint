@@ -18,7 +18,7 @@ Answer a few questions (name, age, pets, hobbies, favorite colors, keywords)
 and mindprint mixes the answers into a password list for authorized password
 audits.
 
-![mindprint collecting details and generating a password list](images/demo.gif?v=2)
+![mindprint collecting details and generating a password list](images/demo.gif?v=3)
 
 It shows how guessable passwords built from personal details are. If a
 password could come out of this tool, it's a weak password.
