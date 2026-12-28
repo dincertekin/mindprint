@@ -29,9 +29,9 @@ def generate_passwords(first_name, last_name, age, keywords, colors, pets, hobbi
 
 def main():
     parser = argparse.ArgumentParser(
-        prog='passdict',
+        prog='mindprint',
         description='A password generator tool based on user information.',
-        epilog='For more info, visit: github.com/dincertekin/passdict'
+        epilog='For more info, visit: github.com/dincertekin/mindprint'
     )
 
     parser.add_argument('-a', '--min', type=int, default=6, help='Minimum password length')
@@ -40,7 +40,7 @@ def main():
     args = parser.parse_args()
 
     f = Figlet(font='slant')
-    print(f.renderText('passdict'))
+    print(f.renderText('mindprint'))
 
     first_name = Prompt.ask("First Name")
     last_name = Prompt.ask("Last Name")
