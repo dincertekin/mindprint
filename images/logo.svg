@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="Mindprint">
+
+<g><path d="M35.17 52.01A16 16 0 0 1 48.05 42.12" stroke="#0f172a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M51.95 42.12A16 16 0 0 1 64.83 52.01" stroke="#2563eb" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M26.82 48.63A25 25 0 0 1 46.95 33.19" stroke="#0f172a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M53.05 33.19A25 25 0 0 1 73.18 48.63" stroke="#2563eb" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M18.48 45.26A34 34 0 0 1 45.86 24.25" stroke="#0f172a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M54.14 24.25A34 34 0 0 1 81.52 45.26" stroke="#2563eb" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="50" cy="56" r="8" fill="#2563eb"/>
+<path d="M46 56L47.6 74a2.4 2.4 0 0 0 4.8 0L54 56Z" fill="#2563eb"/></g>
+</svg>
